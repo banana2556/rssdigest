@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/lucachen/rssdigest/internal/feeds"
+	"github.com/banana2556/rssdigest/internal/feeds"
 )
 
 // Digest is the rendered model for one email.

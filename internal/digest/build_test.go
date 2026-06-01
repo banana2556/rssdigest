@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/lucachen/rssdigest/internal/feeds"
+	"github.com/banana2556/rssdigest/internal/feeds"
 )
 
 func mkItems(now time.Time) []feeds.Item {

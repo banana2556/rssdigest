@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/lucachen/rssdigest/internal/feeds"
+	"github.com/banana2556/rssdigest/internal/feeds"
 )
 
 func TestBuildPrompt_includesTitlesAndSummaries(t *testing.T) {

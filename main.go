@@ -12,11 +12,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/lucachen/rssdigest/internal/config"
-	"github.com/lucachen/rssdigest/internal/digest"
-	"github.com/lucachen/rssdigest/internal/feeds"
-	"github.com/lucachen/rssdigest/internal/mail"
-	"github.com/lucachen/rssdigest/internal/summarize"
+	"github.com/banana2556/rssdigest/internal/config"
+	"github.com/banana2556/rssdigest/internal/digest"
+	"github.com/banana2556/rssdigest/internal/feeds"
+	"github.com/banana2556/rssdigest/internal/mail"
+	"github.com/banana2556/rssdigest/internal/summarize"
 )
 
 func main() {

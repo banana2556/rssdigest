@@ -1,3 +1,3 @@
-module github.com/lucachen/rssdigest
+module github.com/banana2556/rssdigest
 
 go 1.26.3

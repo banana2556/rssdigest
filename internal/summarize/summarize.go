@@ -10,7 +10,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/lucachen/rssdigest/internal/feeds"
+	"github.com/banana2556/rssdigest/internal/feeds"
 )
 
 // Summarizer produces an overview from a prompt.

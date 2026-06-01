@@ -25,7 +25,7 @@ A summary of today's themes…
 ## Install
 
 ```bash
-go install github.com/lucachen/rssdigest@latest
+go install github.com/banana2556/rssdigest@latest
 ```
 
 ## Quick start (local)
